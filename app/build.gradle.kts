@@ -10,8 +10,8 @@ android {
         applicationId = "com.rustysound"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 3
+        versionName = "1.3"
     }
     buildFeatures { compose = true }
     compileOptions {
@@ -28,4 +28,3 @@ dependencies {
     implementation("androidx.media3:media3-exoplayer:1.5.1")
     implementation("androidx.media3:media3-session:1.5.1")
 }
-
